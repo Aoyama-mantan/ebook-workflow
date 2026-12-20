@@ -1,0 +1,28 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+
+# Local Calibre portable binaries & isolated runtime cache
+vendor/
+.calibre_runtime/
+
+# Temporary / sample ebooks & test artifacts
+*.tmp.pdf
+*.covertmp.pdf
+*.blanktmp.pdf
+*.tocnum.pdf
+*.ocrtmp.pdf
+*.cleantmp.epub
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
